@@ -1,0 +1,12 @@
+{
+  "title": "CONFORMANCE-WITNESS",
+  "description": "Evaluate a named interface and version against an independent criteria set and normative test corpus, preserving all verdicts.",
+  "creators": [
+    {
+      "name": "Šotek, Miroslav",
+      "orcid": "0009-0009-3560-0851"
+    }
+  ],
+  "license": "AGPL-3.0-or-later",
+  "upload_type": "software"
+}
