@@ -1,12 +1,19 @@
 {
-  "title": "CONFORMANCE-WITNESS",
-  "description": "Evaluate a named interface and version against an independent criteria set and normative test corpus, preserving all verdicts.",
   "creators": [
     {
+      "affiliation": "ANULUM",
       "name": "Šotek, Miroslav",
       "orcid": "0009-0009-3560-0851"
     }
   ],
+  "description": "Architecture-only repository validation tooling and design for an independent conformance tool that evaluates a named implementation at one version against a versioned criterion pack and seals every criterion result. No pack or record schema is released.",
+  "keywords": [
+    "conformance testing",
+    "quantum software",
+    "certification",
+    "interchange formats"
+  ],
   "license": "AGPL-3.0-or-later",
+  "title": "Conformance Witness",
   "upload_type": "software"
 }

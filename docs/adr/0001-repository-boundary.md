@@ -5,14 +5,40 @@ Commercial license available
 © Code 2020–2026 Miroslav Šotek. All rights reserved.
 ORCID: 0009-0009-3560-0851
 Contact: www.anulum.li | protoscience@anulum.li
-CONFORMANCE-WITNESS — repository construction preview
+CONFORMANCE-WITNESS — repository foundation
 -->
-# Repository boundary
 
-Status: proposed construction profile.
+# Decision: keep conformance evaluation in the independent Conformance Witness
 
-Evaluate a named interface and version against an independent criteria set and normative test corpus, preserving all verdicts.
+## Context
 
-Declare a subject, version, criterion set and independent normative corpus, then run through the public subject interface.
+A conformance claim made by the implementation's own tests checks the implementation against itself. An independent tool with versioned criterion packs and normative sources lets any subject be evaluated the same way, with every failure kept.
 
-Acceptance requires this independent check: Reject self-certification or an incomplete criterion set. Preserve failed and inapplicable criteria in inspection and in the Studio viewer.
+## Decision
+
+**What Conformance Witness owns:**
+- criterion pack;
+- subject;
+- criterion result;
+- certificate.
+
+**What it imports:** none from the group's other repositories; it reads their public records by digest.
+
+**Owned elsewhere:**
+
+| Responsibility | Owner |
+|---|---|
+| the subjects under evaluation | their own projects |
+| compilation | SCPN QC Compiler |
+| hardware adapters | SCPN QC HAL |
+
+## Consequences
+
+**What can be qualified now:** repository governance and validation tooling, before domain code exists.
+
+**What it cannot qualify:** unimplemented schemas, checks or records.
+
+**Architectural consequences:**
+- Criterion packs are versioned and cite their sources.
+- Certificates keep every criterion result.
+- A dependency between the group's repositories is a pinned local release (a wheel and its digest), never a sibling path or an editable install, and it points one way only.

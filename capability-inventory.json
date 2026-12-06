@@ -1,0 +1,12 @@
+{
+  "capabilities": [],
+  "claims": [],
+  "evidence_maturity": "architecture_only",
+  "lifecycle": "public_repository",
+  "qualified_owned_schema_ids": [],
+  "repository_name": "CONFORMANCE-WITNESS",
+  "source_metadata": {
+    "path": "repository-domain.json",
+    "sha256": "ba0395c5c9bc5078623e7ba94530e2a54ea4e5f650fb8c2ea6ef61ef9c461592"
+  }
+}

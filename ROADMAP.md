@@ -5,12 +5,35 @@ Commercial license available
 © Code 2020–2026 Miroslav Šotek. All rights reserved.
 ORCID: 0009-0009-3560-0851
 Contact: www.anulum.li | protoscience@anulum.li
-CONFORMANCE-WITNESS — repository construction preview
+CONFORMANCE-WITNESS — repository foundation
 -->
-# Construction sequence
 
-Declare a subject, version, criterion set and independent normative corpus, then run through the public subject interface.
+# Roadmap
 
-Reject self-certification or an incomplete criterion set. Preserve failed and inapplicable criteria in inspection and in the Studio viewer.
+## Current foundation
 
-Install the candidate outside the source tree, verify a real consumer and exercise withdrawal before proposing an independent release.
+**Being qualified:**
+- repository identity and legal texts;
+- architecture and governance;
+- native documentation;
+- dedicated validation tools.
+
+**Domain capabilities and claims:** empty.
+
+## Capability milestones
+
+1. **Criterion pack format** and the first interchange pack.
+2. **Subject identity and criterion results** with failures kept.
+3. **Sealed certificates** and their Studio view.
+
+**Enrolled with every implementation change:**
+- strict native typing and linting;
+- native documentation;
+- meaningful statement and branch coverage;
+- affected boundary tests and benchmarks.
+
+**Requires its own evidence and explicit approval:**
+- any live or hardware campaign;
+- public activation and release.
+
+No availability date is promised. No performance or productivity gain is promised either.
