@@ -24,7 +24,7 @@ LIFECYCLE = "public_repository"
 PUBLIC_REMOTE = "https://github.com/anulum/conformance-witness"
 PROFILE_SHA256 = "f453a70eae008c41f8d26a1f495ec3636f64739bcedb9caac0bdf8774300905c"
 STANDARD_SHA256 = "8421674a61444474447fad2f4d2bfc54dc5a1ea12ae988785e57dbcab385938c"
-LOCK_SHA256 = "412ab67d79401dbc175573a36197e7d9e1e875d6260defbdc7120cc6afc626bd"
+LOCK_SHA256 = "adc0a456afef04c555facb8819831d23f149c1cb13e113c870e488d0c81d2edf"
 MAX_INPUT_BYTES = 1_048_576
 #: The four record schemas this repository plans to own and byte-host, in contract order.
 PLANNED_OWNED_SCHEMA_IDS = (

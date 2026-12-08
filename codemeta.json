@@ -1,0 +1,33 @@
+{
+  "@context": "https://w3id.org/codemeta/3.0",
+  "author": [
+    {
+      "affiliation": {
+        "name": "ANULUM",
+        "type": "Organization"
+      },
+      "email": "protoscience@anulum.li",
+      "familyName": "Šotek",
+      "givenName": "Miroslav",
+      "id": "https://orcid.org/0009-0009-3560-0851",
+      "type": "Person"
+    }
+  ],
+  "codeRepository": "https://github.com/anulum/conformance-witness",
+  "description": "Architecture-only repository validation tooling and design for an independent conformance tool that evaluates a named implementation at one version against a versioned criterion pack and seals every criterion result. No pack or record schema is released.",
+  "developmentStatus": "https://www.repostatus.org/#concept",
+  "issueTracker": "https://github.com/anulum/conformance-witness/issues",
+  "keywords": [
+    "conformance testing",
+    "quantum software",
+    "certification",
+    "interchange formats"
+  ],
+  "license": "https://spdx.org/licenses/AGPL-3.0-or-later",
+  "name": "Conformance Witness",
+  "programmingLanguage": [
+    "Python"
+  ],
+  "type": "SoftwareSourceCode",
+  "url": "https://anulum.li/"
+}

@@ -33,6 +33,7 @@ Conformance Witness is part of the **SCPN Quantum Computing Systems** group (SCP
 There is no certify or inspect command, no registered record format, and no criterion pack, result or certificate.
 
 **What does not exist yet:**
+
 - a criterion pack or its CI;
 - a subject or criterion-result record;
 - a certificate;
@@ -61,6 +62,7 @@ There is no certify or inspect command, no registered record format, and no crit
 **Downstream:** library and command-line users, and the Studio typed-document viewer, read its certificates by digest.
 
 **Explicit non-claims and operating boundaries:**
+
 - A subject cannot certify itself, and an incomplete criterion pack is refused.
 - Failed and inapplicable criteria are preserved in the certificate and in every view of it.
 - It is independent of what it checks: it never imports another repository's internals and reads only public records and releases, by digest.
@@ -68,6 +70,7 @@ There is no certify or inspect command, no registered record format, and no crit
 ## Current tooling
 
 Repository controls inspect:
+
 - metadata and source attribution;
 - workflows and dependency alignment;
 - native documentation and repository inventory;
@@ -90,6 +93,7 @@ None of the planned record schemas is registered or qualified by this foundation
 Read [Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting](SECURITY.md) and [citation metadata](CITATION.cff).
 
 **Not claimed:**
+
 - a hosted service, released package or DOI;
 - a public CI status;
 - a criterion pack, a criterion result or a certificate.
@@ -115,6 +119,7 @@ Source is licensed under [AGPL-3.0-or-later](LICENSE). A commercial licence is a
 </p>
 
 ## Text and data mining reservation
+
 The rightsholder, Miroslav Šotek (ANULUM), expressly reserves the use of the
 works in this repository for text and data mining, including the collection of
 this content for, and its use in, training, fine-tuning or evaluating machine

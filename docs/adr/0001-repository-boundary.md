@@ -17,6 +17,7 @@ A conformance claim made by the implementation's own tests checks the implementa
 ## Decision
 
 **What Conformance Witness owns:**
+
 - criterion pack;
 - subject;
 - criterion result;
@@ -39,6 +40,7 @@ A conformance claim made by the implementation's own tests checks the implementa
 **What it cannot qualify:** unimplemented schemas, checks or records.
 
 **Architectural consequences:**
+
 - Criterion packs are versioned and cite their sources.
 - Certificates keep every criterion result.
 - A dependency between the group's repositories is a pinned local release (a wheel and its digest), never a sibling path or an editable install, and it points one way only.

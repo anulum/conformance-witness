@@ -23,11 +23,13 @@ Foundation qualification is in progress.
 ## Future domain inputs
 
 **Supplied data, with no authority.** The following inputs are treated strictly as supplied data:
+
 - subject artefacts;
 - criterion packs;
 - oracle outputs.
 
 They grant no authority to:
+
 - let a subject certify itself;
 - drop a failed criterion;
 - accept an incomplete pack.
