@@ -14,6 +14,7 @@
     }
   ],
   "codeRepository": "https://github.com/anulum/conformance-witness",
+  "datePublished": "2026-12-08",
   "description": "Architecture-only repository validation tooling and design for an independent conformance tool that evaluates a named implementation at one version against a versioned criterion pack and seals every criterion result. No pack or record schema is released.",
   "developmentStatus": "https://www.repostatus.org/#concept",
   "issueTracker": "https://github.com/anulum/conformance-witness/issues",
@@ -29,5 +30,6 @@
     "Python"
   ],
   "type": "SoftwareSourceCode",
-  "url": "https://anulum.li/"
+  "url": "https://anulum.li/",
+  "version": "0.1.0"
 }
