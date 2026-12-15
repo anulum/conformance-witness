@@ -1,0 +1,23 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Commercial license available
+# © Concepts 1996–2026 Miroslav Šotek. All rights reserved.
+# © Code 2020–2026 Miroslav Šotek. All rights reserved.
+# ORCID: 0009-0009-3560-0851
+# Contact: www.anulum.li | protoscience@anulum.li
+# CONFORMANCE-WITNESS — repository facts of the shared foundation tools
+
+[repository]
+name = "CONFORMANCE-WITNESS"
+scope = "local_scaffold"
+code_paths = ["tools", "tests"]
+
+[schedule]
+scorecard_cron = "3 3 * * 1"
+
+[pins]
+"dependency-provenance.json" = "e59a033aa02117c0f6c21a6cbf1180517880ffeee1a7d7c6a550db65c099e958"
+"native-tool-provenance.json" = "d485bb4bfa6bf75d310ba8e20d2981402c280d75c59c5cf793878dbeabba7510"
+"workflow-provenance.json" = "3ea22bd7f8f566d7e572588e5a68e877f2e32aeedf96b193cf36d1fe734f52d0"
+
+[sizes]
+"native-tool-provenance.json" = 8254
