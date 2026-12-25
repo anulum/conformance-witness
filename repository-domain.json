@@ -15,9 +15,9 @@
   "qualified_owned_schema_ids": [],
   "repository_name": "CONFORMANCE-WITNESS",
   "tooling_python": {
-    "actual_version": "3.13.16",
+    "actual_version": "3.13.18",
     "design_baseline": "3.13",
-    "development_lock_sha256": "8d35caaa88de9d4d8f74ec635e1a31ffb53ebdd9972123da6e73cf93c859f3d0",
+    "development_lock_sha256": "e14abb02a14db8c66a97aa0a34aad9f814695680796c57c9639cc7d6c229bf19",
     "supported_range": ">=3.13.16,<3.14"
   },
   "validation_profile": {
