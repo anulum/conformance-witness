@@ -22,7 +22,7 @@ REPOSITORY_NAME = "CONFORMANCE-WITNESS"
 LIFECYCLE = "public_repository"
 #: The canonical public remote: the lower-case repository name under the owner account.
 PUBLIC_REMOTE = "https://github.com/anulum/conformance-witness"
-LOCK_SHA256 = "b56c109af0deafb8c74c29b489c29ea5d035b968ccb0eb1928546b48dfea8671"
+LOCK_SHA256 = "7b0978ae78e5bc2b5894c190e856ef9ccb99bed7f303ca42c962f827eacc0190"
 MAX_INPUT_BYTES = 1_048_576
 #: The four record schemas this repository plans to own and byte-host, in contract order.
 PLANNED_OWNED_SCHEMA_IDS = (
